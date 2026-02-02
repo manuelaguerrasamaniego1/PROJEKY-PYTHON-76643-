@@ -1,0 +1,4 @@
+id;name;value
+1;Python od podstaw;39.99
+2;Bazy danych MongoDB;45.50
+3;Programowanie obiektowe;50.00

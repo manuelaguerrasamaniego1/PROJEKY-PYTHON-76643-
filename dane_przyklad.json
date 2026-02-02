@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Python od podstaw",
+        "value": 39.99
+    },
+    {
+        "id": 2,
+        "name": "Bazy danych MongoDB",
+        "value": 45.50
+    },
+    {
+        "id": 3,
+        "name": "Programowanie obiektowe",
+        "value": 50.00
+    }
+]
